@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Start Screen -->
+        <div class="screen active" id="startScreen">
+            <div class="start-content">
+                <div class="start-icon">🧠</div>
+                <h1>Quiz Game</h1>
+                <p>Test your knowledge!</p>
+                <div class="category-select">
+                    <h3>Select Category</h3>
+                    <div class="categories" id="categoryList"></div>
+                </div>
+                <button class="btn-start" id="startBtn">Start Quiz</button>
+            </div>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div class="screen" id="quizScreen">
+            <div class="quiz-header">
+                <div class="quiz-info">
+                    <span class="question-count" id="questionCount">1/10</span>
+                    <span class="category-badge" id="categoryBadge">General</span>
+                </div>
+                <div class="timer" id="timer">
+                    <span class="timer-icon">⏱️</span>
+                    <span class="timer-value" id="timerValue">30</span>
+                </div>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <div class="question-area">
+                <h2 class="question" id="questionText">Question goes here?</h2>
+                <div class="answers" id="answersList"></div>
+            </div>
+            <div class="quiz-footer">
+                <div class="score-display">
+                    Score: <span id="currentScore">0</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Results Screen -->
+        <div class="screen" id="resultScreen">
+            <div class="result-content">
+                <div class="result-icon" id="resultIcon">🎉</div>
+                <h1 id="resultTitle">Great Job!</h1>
+                <div class="result-score">
+                    <span class="score-value" id="finalScore">0</span>
+                    <span class="score-label">Points</span>
+                </div>
+                <div class="result-stats">
+                    <div class="result-stat">
+                        <span class="result-stat-value" id="correctCount">0</span>
+                        <span class="result-stat-label">Correct</span>
+                    </div>
+                    <div class="result-stat">
+                        <span class="result-stat-value" id="wrongCount">0</span>
+                        <span class="result-stat-label">Wrong</span>
+                    </div>
+                    <div class="result-stat">
+                        <span class="result-stat-value" id="accuracy">0%</span>
+                        <span class="result-stat-label">Accuracy</span>
+                    </div>
+                </div>
+                <div class="result-actions">
+                    <button class="btn-play-again" id="playAgainBtn">Play Again</button>
+                    <button class="btn-home" id="homeBtn">Home</button>
+                </div>
+                <div class="high-scores">
+                    <h3>🏆 High Scores</h3>
+                    <div class="high-scores-list" id="highScoresList"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

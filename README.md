@@ -1,25 +1,16 @@
 # Quiz Game
 
-A multiple choice quiz game with timer, score tracking, categories, and high scores.
+Interactive quiz game with multiple categories and timer.
 
 ## Features
-
-- Multiple choice questions
-- Countdown timer for each question
-- Score tracking with time bonus
-- Multiple categories
+- 3 categories (General, Science, History)
+- 30-second timer per question
+- Score tracking
 - Progress bar
-- Results screen with stats
-- High scores with localStorage persistence
-- Colorful modern UI
+- Results screen
 
-## Technologies
+## Run
+Open `index.html` in browser.
 
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- localStorage API
-
-## Usage
-
-Open `index.html` in a web browser to play.
+## Tech
+HTML5, CSS3, JavaScript

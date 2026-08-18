@@ -7,79 +7,32 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <!-- Start Screen -->
-        <div class="screen active" id="startScreen">
-            <div class="start-content">
-                <div class="start-icon">🧠</div>
-                <h1>Quiz Game</h1>
-                <p>Test your knowledge!</p>
-                <div class="category-select">
-                    <h3>Select Category</h3>
-                    <div class="categories" id="categoryList"></div>
-                </div>
-                <button class="btn-start" id="startBtn">Start Quiz</button>
-            </div>
+    <div class="app">
+        <div class="start-screen" id="startScreen">
+            <h1>🧠 Quiz Game</h1>
+            <p>Test your knowledge!</p>
+            <select id="categorySelect">
+                <option value="general">General Knowledge</option>
+                <option value="science">Science</option>
+                <option value="history">History</option>
+            </select>
+            <button onclick="startQuiz()">Start Quiz</button>
         </div>
-
-        <!-- Quiz Screen -->
-        <div class="screen" id="quizScreen">
-            <div class="quiz-header">
-                <div class="quiz-info">
-                    <span class="question-count" id="questionCount">1/10</span>
-                    <span class="category-badge" id="categoryBadge">General</span>
-                </div>
-                <div class="timer" id="timer">
-                    <span class="timer-icon">⏱️</span>
-                    <span class="timer-value" id="timerValue">30</span>
-                </div>
+        <div class="quiz-screen" id="quizScreen" style="display:none">
+            <div class="header">
+                <span id="questionNum">1/10</span>
+                <span id="scoreDisplay">Score: 0</span>
+                <div class="timer" id="timer">30</div>
             </div>
-            <div class="progress-bar">
-                <div class="progress-fill" id="progressFill"></div>
-            </div>
-            <div class="question-area">
-                <h2 class="question" id="questionText">Question goes here?</h2>
-                <div class="answers" id="answersList"></div>
-            </div>
-            <div class="quiz-footer">
-                <div class="score-display">
-                    Score: <span id="currentScore">0</span>
-                </div>
-            </div>
+            <div class="progress"><div class="progress-fill" id="progressFill"></div></div>
+            <h2 id="questionText">Question</h2>
+            <div class="options" id="options"></div>
         </div>
-
-        <!-- Results Screen -->
-        <div class="screen" id="resultScreen">
-            <div class="result-content">
-                <div class="result-icon" id="resultIcon">🎉</div>
-                <h1 id="resultTitle">Great Job!</h1>
-                <div class="result-score">
-                    <span class="score-value" id="finalScore">0</span>
-                    <span class="score-label">Points</span>
-                </div>
-                <div class="result-stats">
-                    <div class="result-stat">
-                        <span class="result-stat-value" id="correctCount">0</span>
-                        <span class="result-stat-label">Correct</span>
-                    </div>
-                    <div class="result-stat">
-                        <span class="result-stat-value" id="wrongCount">0</span>
-                        <span class="result-stat-label">Wrong</span>
-                    </div>
-                    <div class="result-stat">
-                        <span class="result-stat-value" id="accuracy">0%</span>
-                        <span class="result-stat-label">Accuracy</span>
-                    </div>
-                </div>
-                <div class="result-actions">
-                    <button class="btn-play-again" id="playAgainBtn">Play Again</button>
-                    <button class="btn-home" id="homeBtn">Home</button>
-                </div>
-                <div class="high-scores">
-                    <h3>🏆 High Scores</h3>
-                    <div class="high-scores-list" id="highScoresList"></div>
-                </div>
-            </div>
+        <div class="result-screen" id="resultScreen" style="display:none">
+            <h1>🎉 Quiz Complete!</h1>
+            <div class="final-score" id="finalScore">0/10</div>
+            <p id="resultMsg">Great job!</p>
+            <button onclick="restartQuiz()">Play Again</button>
         </div>
     </div>
     <script src="script.js"></script>
